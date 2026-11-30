@@ -8,11 +8,8 @@ Compatible con **Windows, Linux y macOS** (Python 3.9 a 3.13).
 ---
 
 ## ¿Qué archivos incluye el proyecto?
-- **`EspecialistaEnDescanso.py`**: Sistema principal de detección de somnolencia y fatiga en tiempo real para PC (métricas `EAR`, `MAR`, `PERCLOS` ponderado por duración real, postura cefálica 3D `Pitch`/`Roll`/`Yaw`, detección radiométrica de lentes de sol, seguimiento multi-rostro con selección de piloto, preprocesamiento `Gamma Adaptativo + CLAHE`, filtro temporal `EMA` independiente de los FPS y calibración biométrica automática).
-- **`android/`**: **Despertate (Port nativo para Android en Kotlin)** con `MediaPipe Face Landmarker` (478 puntos), `CameraX`, preprocesamiento `Gamma + CLAHE`, detección de lentes de sol, modo flotante en segundo plano (PiP) y guía paso a paso en [`android/README.md`](./android/README.md).
-- **`Sistema de Detección de Somnolencia.pdf`**: Informe técnico final en formato *short paper*.
-- **`Presentación de Despertate.pptx`**: Presentación del proyecto.
-- **`requirements.txt`**: Dependencias del proyecto en Python.
+- **`EspecialistaEnDescanso.py`**: Sistema principal de detección de somnolencia y fatiga en tiempo real (métricas `EAR`, `MAR`, `PERCLOS` ponderado por duración real, postura cefálica 3D `Pitch`/`Roll`/`Yaw`, detección radiométrica de lentes de sol, seguimiento multi-rostro con selección de piloto, preprocesamiento `Gamma Adaptativo + CLAHE`, filtro temporal `EMA` independiente de los FPS y calibración biométrica automática).
+- **`requirements.txt`**: Dependencias del proyecto.
 - **`alarma.wav`**: Archivo de alerta sonora (si no se encuentra, el programa lo sintetiza automáticamente).
 - **`shape_predictor_68_face_landmarks.dat`**: Modelo de 68 landmarks de `dlib` (pesa ~96 MB; **el programa lo descarga y descomprime automáticamente** la primera vez que se ejecuta si no está en la carpeta).
 - **`Explicacion_EspecialistaEnDescanso.txt`**: Documentación detallada de cada módulo, fórmula y su utilidad en TDI.
@@ -22,12 +19,9 @@ Compatible con **Windows, Linux y macOS** (Python 3.9 a 3.13).
 ## Descarga rápida del repositorio (`git clone`)
 
 ```bash
-git clone https://github.com/TDI-UNRC/drowsiness-detection.git
-cd drowsiness-detection
+git clone https://github.com/jjsarguello/TDI-Sistema-de-Detecci-n-de-Somnolencia-Drowsiness-detection-.git
+cd TDI-Sistema-de-Detecci-n-de-Somnolencia-Drowsiness-detection-
 ```
-
-> **¿Querés probar la aplicación móvil para Android?**  
-> Abrí directamente la subcarpeta **`android/`** desde Android Studio y seguí las instrucciones de [`android/README.md`](./android/README.md).
 
 ---
 
